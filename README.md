@@ -26,14 +26,18 @@ devices.
 
 ```text
 .
-├── server.js                  # HTTP server, game logic, and browser client
+├── server.js                  # HTTP server and game logic
 ├── START-MEME-PARTY.bat       # Windows launcher (uses Node.js from PATH)
 ├── memes/                     # 205 image templates and their JSON metadata
+├── public/
+│   ├── index.html              # Main game UI
+│   └── test.html               # Template preview and selection
 ├── docs/
 │   └── meme-templates.md      # Template format and audit notes
 ├── tools/
 │   └── validate-meme-templates.js
 └── tests/
+    ├── round-tags.test.js
     └── validate-meme-templates.test.js
 ```
 
@@ -45,8 +49,10 @@ include their source and license information.
 ## Game and templates
 
 Create a room, share its code or QR code, and configure rounds, time, and
-whether everyone sees the same template. The host can preview and enable or
-disable templates at `/test`; those choices are stored locally in
+whether everyone sees the same template. The host can enter room tags; one
+tag is chosen per round and shown as the meme prompt. Tags are room-level
+only, not template filters. The host can preview and enable or disable
+templates at `/test`; those choices are stored locally in
 `memes/.auswahl.json`.
 
 Template metadata and text-box positioning are documented in

@@ -42,13 +42,13 @@ miss the intended meme panel.
 
 ## Metadata audit of the supplied archive
 
-The uploaded bundle had 205 images and 205 matching JSON sidecars. Of those,
-83 sidecars defined custom text boxes; all provided coordinates were
-numerically inside their image bounds. The remaining 122 rely on the
-standard top/bottom boxes. This automated bounds check cannot confirm that a
-box aligns with the intended region in the actual image, so review those
-overlays in `/test`; the images and sidecars are included in `memes/` after
-the repository owner confirmed public redistribution rights.
+The catalog has 205 images and 205 matching JSON sidecars. Seventy-seven
+sidecars define custom text boxes; all coordinates are numerically within
+image bounds. The remaining 128 use the standard top/bottom boxes. This
+automated bounds check cannot confirm that a box aligns with the intended
+region in the actual image, so review those overlays in `/test`; the images
+and sidecars are included after the repository owner confirmed public
+redistribution rights.
 
 Visual review corrected the most obvious generated-layout mismatches:
 `Galaxy Brain` now uses the blank left side of each panel, `Distracted
@@ -59,12 +59,12 @@ Templates with a single scene and no matching panel layout now use the
 standard top/bottom caption areas instead of arbitrary equal-height strips.
 
 The sidecars contained `name`, `quelle`, and optional `boxes`; none contained
-template tags. The game's existing “Themenschwerpunkte” are per-room prompt
-labels shown during play, not tags used to classify or filter templates.
-Consequently, the current game has no template-tag system or reliable way to
-identify which source templates are “current” versus “classic”. The sidecars
-also contain no creation dates, so that distinction cannot be inferred
-reliably from this catalog. Do not treat room topics as template categories.
+template tags. The game uses room-level tags only: the host supplies a list,
+one is selected in shuffled order per round (without repeating until the list
+has been used), and that tag appears as the prompt for every meme in the
+round. They do not classify or filter templates. The sidecars also contain
+no creation dates, so which source templates are “current” versus “classic”
+cannot be inferred reliably from this catalog.
 
 ## Publishing
 

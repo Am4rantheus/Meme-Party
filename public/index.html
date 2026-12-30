@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Meme-Party</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#14151d;color:#f0f2f8;padding-bottom:48px}
+#app{max-width:760px;margin:0 auto;padding:14px}
+h1{font-size:26px;margin:10px 0}
+h2{font-size:20px;margin:6px 0}
+.sub{color:#9aa0b4;font-size:14px;margin-bottom:12px}
+.card{background:#1e2030;border:1px solid #2c2f45;border-radius:14px;padding:14px;margin:10px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+label{font-size:13px;color:#9aa0b4;display:block;margin:10px 0 4px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #3a3e5c;background:#151625;color:#f0f2f8;font-size:17px;outline:none}
+input:focus,select:focus{border-color:#ff6a3d}
+.btn{display:inline-block;border:none;border-radius:12px;padding:13px 18px;font-size:17px;font-weight:600;color:#fff;background:#3a3e5c;cursor:pointer;user-select:none;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:#ff5b2e}
+.btn-grey{background:#3a3e5c}
+.btn-gold{background:#c8922a}
+.btn.big{font-size:19px;padding:16px 22px;width:100%;margin-top:12px}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.timer{height:10px;border-radius:6px;background:#2a2c3f;overflow:hidden;margin:8px 0}
+.timer>div{height:100%;background:linear-gradient(90deg,#ff5b2e,#ffb02e);width:100%}
+.tsec{font-size:14px;color:#9aa0b4;text-align:right}
+.memebox{position:relative;width:min(94vw,460px);margin:10px auto;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.memebox img{display:block;width:100%;min-height:120px}
+.mbox{position:absolute;display:flex;overflow:hidden;word-break:break-word;font-family:Impact,"Arial Black",Arial,sans-serif;line-height:1.06;letter-spacing:.5px;padding:0 1%}
+.mbox.caps{text-transform:uppercase}
+.mbox.mfont-arial{font-family:Arial,Helvetica,sans-serif;letter-spacing:0;font-weight:bold}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#262a3e;border:1px solid #363b58;border-radius:999px;padding:6px 12px;margin:4px 6px 0 0;font-size:15px}
+.chip.off{opacity:.4}
+.chip .kick{color:#ff7b5e;margin-left:6px;font-weight:700;cursor:pointer;padding:0 4px}
+.votes{display:flex;gap:10px;justify-content:center;margin:14px 0 8px}
+.vbtn{flex:1;max-width:150px;font-size:32px;padding:12px 0 8px;border-radius:14px;border:2px solid #3a3e5c;background:#1e2030;color:#fff;cursor:pointer;font-family:inherit}
+.vbtn .vsub{display:block;font-size:11px;color:#9aa0b4;letter-spacing:2px;margin-top:4px}
+.vbtn.sel{border-color:#fff;background:#2c3049}
+.vbtn[disabled]{opacity:.4;pointer-events:none}
+.buddyrow{text-align:center;margin:6px 0 10px}
+.hint{font-size:13px;color:#9aa0b4;margin:8px 0;text-align:center}
+.lrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 6px;border-bottom:1px solid #262a3e;font-size:16px}
+.lrow:last-child{border-bottom:none}
+.pts{font-weight:700;white-space:nowrap}
+.p1{color:#ffd44d}.p2{color:#c9ccd9}.p3{color:#d2915b}
+.pill{display:inline-block;background:#262a3e;border-radius:8px;padding:4px 10px;font-size:13px;color:#9aa0b4;margin:2px 4px 2px 0}
+.code{font-family:monospace;font-size:34px;font-weight:700;letter-spacing:8px;color:#fff;background:#101220;padding:10px 18px;border-radius:12px;display:inline-block;margin:8px 0}
+.qr-block{width:min(76vw,300px);margin:14px auto 4px}
+.qr-block .qr{width:100%;display:block}
+.qr-block .btn{width:100%;margin-top:10px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}
+.topics .tlabel{font-size:13px;color:#9aa0b4;letter-spacing:1px;text-transform:uppercase}
+.topic{border-radius:999px;padding:7px 14px;font-size:15px;font-weight:700;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.topic.t0{background:#c0392b}.topic.t1{background:#8e44ad}.topic.t2{background:#2471a3}.topic.t3{background:#148f77}
+.topic.t4{background:#b9770e}.topic.t5{background:#8e5b0e}.topic.t6{background:#9165a8}.topic.t7{background:#427a92}
+.topicbar{width:min(94vw,460px);margin:0 auto}
+.qr{background:#fff;padding:10px;border-radius:12px;box-sizing:border-box}
+.qr svg{width:100%;height:auto;display:block}
+.overlay{position:fixed;inset:0;background:rgba(10,10,16,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:50;padding:20px;text-align:center;overflow:auto}
+.overlay .qr{width:min(84vw,460px)}
+.bigcode{font-family:monospace;font-size:52px;font-weight:800;letter-spacing:14px;margin:16px 0 6px}
+.urltxt{color:#9aa0b4;font-size:15px;word-break:break-all}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#ff5b2e;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;z-index:60;max-width:90vw}
+.hostbar{position:fixed;top:10px;right:10px;display:flex;gap:8px;z-index:40}
+.hostbar .btn{padding:9px 13px;font-size:14px}
+.podium{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin:18px 0}
+.pod{width:31%;background:#1e2030;border:1px solid #2c2f45;border-radius:12px;padding:12px 6px;text-align:center;font-size:15px;overflow:hidden}
+.pod .medal{font-size:34px}
+.center{text-align:center}
+.narrow{max-width:430px;margin:0 auto}
+.waiting{font-size:16px;color:#9aa0b4;text-align:center;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="hostbar" id="hostbar" style="display:none"></div>
+<div id="app"></div>
+<script src="/qr.js"></script>
+<script>
+(function(){
+'use strict';
+var app=document.getElementById('app');
+var hostbar=document.getElementById('hostbar');
+var S=null,creds=null,viewKey='',es=null,overlay=null;
+var pollTimer=null,tickTimer=null,toastTimer=null,updateFn=null;
+
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!==undefined&&txt!==null)e.textContent=String(txt);return e}
+function add(p){for(var i=1;i<arguments.length;i++){var c=arguments[i];if(c)p.appendChild(typeof c==='string'?document.createTextNode(c):c)}return p}
+function on(e,t,fn){e.addEventListener(t,fn)}
+function byId(i){return document.getElementById(i)}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild)}
+function showErr(m){var t=el('div','toast',m);document.body.appendChild(t);clearTimeout(toastTimer);toastTimer=setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t)},4000)}
+function api(path,body){return fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){return r.json()},function(){return{ok:false,error:'Keine Verbindung zum Server.'}})}
+function qs(n){var m=new RegExp('[?&]'+n+'=([^&]*)').exec(location.search);return m?decodeURIComponent(m[1].replace(/\+/g,' ')):''}
+function saveCreds(){if(!creds)return;try{localStorage.setItem('mp:'+creds.code,JSON.stringify(creds));localStorage.setItem('mp:last',creds.code)}catch(e){}}
+function loadCreds(code){try{var s=localStorage.getItem('mp:'+code);return s?JSON.parse(s):null}catch(e){return null}}
+function forget(){if(!creds)return;try{localStorage.removeItem('mp:'+creds.code);localStorage.removeItem('mp:last')}catch(e){}}
+
+function makeQr(box,text){try{var q=qrcode(0,'M');q.addData(text);q.make();box.innerHTML=q.createSvgTag({cellSize:6,margin:2})}catch(e){}}
+
+function action(type,extra){
+  var body={type:type,code:creds.code,playerId:creds.playerId,token:creds.token};
+  if(extra)for(var k in extra)body[k]=extra[k];
+  return api('/api/action',body).then(function(r){if(r&&!r.ok&&r.error)showErr(r.error)});
+}
+
+function reset(){
+  if(es){es.close();es=null}
+  forget();creds=null;S=null;viewKey='~';
+  showLanding('', 'Verbindung getrennt. Bitte erneut beitreten.');
+}
+
+function startApp(){
+  saveCreds();
+  if(es)es.close();
+  es=new EventSource('/api/stream?code='+encodeURIComponent(creds.code)+'&playerId='+encodeURIComponent(creds.playerId)+'&token='+encodeURIComponent(creds.token));
+  es.onmessage=function(ev){try{var d=JSON.parse(ev.data);if(d.removed){reset();return}S=d;render()}catch(e){}};
+  if(!pollTimer)pollTimer=setInterval(pollState,2000);
+  if(!tickTimer)tickTimer=setInterval(tick,250);
+}
+function pollState(){
+  if(!creds)return;
+  fetch('/api/state?code='+encodeURIComponent(creds.code)+'&playerId='+encodeURIComponent(creds.playerId)+'&token='+encodeURIComponent(creds.token))
+    .then(function(r){return r.json()},function(){return null})
+    .then(function(d){if(!d)return;if(d.removed||(d.error&&!d.ok)){reset();return}if(d.ok===false)return;S=d;render()});
+}
+
+function boot(){
+  var preRoom=qs('room').toUpperCase().replace(/[^A-Z]/g,'');
+  var saved=null;
+  try{var last=localStorage.getItem('mp:last');if(last)saved=loadCreds(last)}catch(e){}
+  if(saved&&!preRoom){
+    api('/api/reconnect',saved).then(function(r){if(r&&r.ok){creds=saved;startApp()}else showLanding(preRoom)}).catch(function(){showLanding(preRoom)});
+  }else showLanding(preRoom);
+}
+
+function showLanding(preRoom,msg){
+  if(es){es.close();es=null}
+  clear(hostbar);hostbar.style.display='none';clear(app);
+  var h=el('h1',null,'Meme-Party');
+  add(app,h);
+  add(app,el('div','sub','Das Meme-Spiel für euer Schulnetzwerk'));
+  var card=el('div','card narrow');
+  add(card,el('label',null,'Dein Nickname'));
+  var nick=el('input');nick.maxLength=16;nick.placeholder='z. B. MemeMeister';nick.id='nick';add(card,nick);
+  add(card,el('label',null,'Raum-Code (für Mitspieler)'));
+  var codein=el('input');codein.maxLength=4;codein.placeholder='XXXX';codein.autocomplete='off';
+  if(preRoom)codein.value=preRoom;
+  add(card,codein);
+  var bCreate=el('button','btn btn-primary big','Neues Spiel erstellen');
+  on(bCreate,'click',function(){
+    var n=nick.value.trim();
+    if(n.length<2){showErr('Bitte einen Nickname mit mindestens 2 Zeichen eingeben.');return}
+    api('/api/create',{name:n}).then(function(r){
+      if(!r.ok){showErr(r.error);return}
+      creds={code:r.code,playerId:r.playerId,token:r.token};startApp();
+    });
+  });
+  add(card,bCreate);
+  var bJoin=el('button','btn btn-grey big','Raum beitreten');
+  on(bJoin,'click',function(){
+    var n=nick.value.trim(),c=(codein.value||preRoom).toUpperCase().replace(/[^A-Z]/g,'');
+    if(n.length<2){showErr('Bitte einen Nickname mit mindestens 2 Zeichen eingeben.');return}
+    if(c.length!==4){showErr('Bitte den 4-stelligen Raum-Code eingeben (oder QR-Code scannen).');return}
+    api('/api/join',{name:n,code:c}).then(function(r){
+      if(!r.ok){showErr(r.error);return}
+      creds={code:r.code,playerId:r.playerId,token:r.token};startApp();
+    });
+  });
+  add(card,bJoin);
+  add(card,el('div','hint','Lehrkraft: „Neues Spiel erstellen“ wählen. Schülerinnen und Schüler: QR-Code scannen, Nickname eingeben, „Raum beitreten“.'));
+  add(app,card);
+  if(msg)showErr(msg);
+}
+
+function key(){
+  var k=[S.phase,S.round,S.hostId,S.players.length,JSON.stringify(S.settings)];
+  if(S.caption)k.push(S.caption.mySubmitted?1:0,S.caption.file);
+  if(S.rate)k.push(S.rate.meme?S.rate.meme.id:'');
+  if(S.result)k.push(S.result.meme.id);
+  return k.join('|');
+}
+
+function render(){
+  if(!S){showLanding('');return}
+  if(!creds)return;
+  var me=S.you;
+  var k=key();
+  if(k!==viewKey){
+    var refocus=(document.activeElement&&document.activeElement.id==='tagInput');
+    viewKey=k;
+    clear(app);clear(hostbar);updateFn=null;
+    buildHostBar(me);
+    if(S.phase==='lobby')buildLobby(me);
+    else if(S.phase==='caption')buildCaption(me);
+    else if(S.phase==='rate')buildRate(me);
+    else if(S.phase==='memeResult')buildResult(me);
+    else if(S.phase==='roundResult')buildRound(me);
+    else if(S.phase==='final')buildFinal(me);
+    if(refocus){var ti=byId('tagInput');if(ti){ti.focus();var v=ti.value;ti.setSelectionRange(v.length,v.length)}}
+  }
+  if(updateFn)updateFn();
+}
+
+function buildHostBar(me){
+  hostbar.style.display='none';
+  if(!me.host)return;
+  var b=null;
+  if(S.phase==='lobby'){
+    b=el('button','btn btn-grey','QR groß');
+    on(b,'click',showQrOverlay);
+  }else if(S.phase!=='final'){
+    b=el('button','btn btn-grey','Weiter ▸');
+    on(b,'click',function(){action('skip')});
+  }
+  if(b){add(hostbar,b);hostbar.style.display='flex'}
+}
+
+function showQrOverlay(){
+  if(overlay)return;
+  overlay=el('div','overlay');
+  on(overlay,'click',function(){if(overlay.parentNode)overlay.parentNode.removeChild(overlay);overlay=null});
+  add(overlay,el('h2',null,'Zum Beitreten scannen'));
+  var q=el('div','qr');makeQr(q,S.joinUrl);add(overlay,q);
+  add(overlay,el('div','bigcode',S.code));
+  add(overlay,el('div','urltxt',S.joinUrl));
+  add(overlay,el('div','hint','Zum Schließen tippen'));
+  document.body.appendChild(overlay);
+}
+
+function tagsBar(compact){
+  var t=(compact?(S.tags||[]):(S.roundTag?[S.roundTag]:[])).filter(function(x){return x});
+  if(!t.length)return null;
+  var wrap=el('div','topics'+(compact?'':' topicbar'));
+  add(wrap,el('span','tlabel',compact?'Tags im Raum:':'Runden-Tag:'));
+  t.forEach(function(x,i){add(wrap,el('span','topic t'+(i%8),x))});
+  return wrap;
+}
+
+function timerWidget(){
+  var wrap=el('div');
+  var bar=el('div','timer');var fill=el('div');fill.id='tbar';add(bar,fill);
+  var sec=el('div','tsec','');sec.id='tsec';
+  add(wrap,bar);add(wrap,sec);
+  return wrap;
+}
+
+/* Umriss über acht gerichtete Schatten: Nur die Außenkontur wird
+   nachgezeichnet; Innenkonturen (z. B. die Öffnung des Buchstabens A oder
+   der Querbalken) bleiben frei, und der schwarze Rand bleibt kontrastreich. */
+function outlineShadow(fs,color){
+  var s=Math.max(1,Math.round(fs*0.09)),sh=[];
+  for(var k=0;k<8;k++){
+    var a=Math.PI*k/4;
+    var dx=Math.round(Math.cos(a)*s),dy=Math.round(Math.sin(a)*s);
+    sh.push(dx+'px '+dy+'px 0 '+color);
+  }
+  return sh.join(',');
+}
+
+function fitAll(box){
+  var img=box.querySelector('img');
+  if(!img||!img.clientWidth)return;
+  var W=img.clientWidth,H=img.clientHeight;
+  var els=box.querySelectorAll('.mbox');
+  for(var i=0;i<els.length;i++){
+    var d=els[i],b=d._box;if(!b)continue;
+    var col=(b.stroke||'#000');
+    var bh=H*b.h/100;
+    var fs=Math.max(8,bh*(b.size/100)*0.95);
+    d.style.fontSize=fs+'px';
+    d.style.textShadow=outlineShadow(fs,col);
+    var g=0;
+    while((d.scrollWidth>d.clientWidth+1||d.scrollHeight>d.clientHeight+1)&&fs>8&&g++<40){
+      fs*=0.92;
+      d.style.fontSize=fs+'px';
+      d.style.textShadow=outlineShadow(fs,col);
+    }
+  }
+}
+
+function memeBox(t, texts){
+  var box=el('div','memebox');
+  var img=el('img');img.src='/memes/'+encodeURIComponent(t.file);img.alt='Meme-Vorlage';
+  on(img,'load',function(){fitAll(box)});
+  add(box,img);
+  var boxes=(t&&t.boxes)||[];
+  for(var i=0;i<boxes.length;i++){
+    var b=boxes[i];
+    var d=el('div','mbox'+(b.caps?' caps':'')+(b.font==='arial'?' mfont-arial':''));
+    d._box=b;
+    d.style.left=b.x+'%';d.style.top=b.y+'%';d.style.width=b.w+'%';d.style.height=b.h+'%';
+    d.style.color=b.color||'#fff';
+    if(b.align==='left')d.style.justifyContent='flex-start';
+    else if(b.align==='right')d.style.justifyContent='flex-end';
+    else d.style.justifyContent='center';
+    d.style.alignItems=(b.valign==='middle')?'center':'flex-start';
+    if(b.rotation)d.style.transform='rotate('+b.rotation+'deg)';
+    d.textContent=(texts&&texts[i])?String(texts[i]):'';
+    add(box,d);
+  }
+  setTimeout(function(){fitAll(box)},60);
+  return box;
+}
+
+function buildLobby(me){
+  add(app,el('h1',null,'Meme-Party'));
+  add(app,el('div','sub','Warteraum'));
+  var card=el('div','card center');
+  add(card,el('div','pill','Raum-Code'));
+  add(card,el('div','code',S.code));
+  add(card,el('div','urltxt',S.joinUrl));
+  add(card,el('div','hint','Schülerinnen und Schüler: QR-Code scannen oder Code + Nickname eingeben.'));
+  if(me.host){
+    var qb=el('div','qr-block');
+    var q=el('div','qr');makeQr(q,S.joinUrl);add(qb,q);
+    var bq=el('button','btn btn-grey','QR-Code groß anzeigen');
+    on(bq,'click',showQrOverlay);add(qb,bq);
+    add(card,qb);
+  }
+  add(app,card);
+  var pc=el('div','card');
+  add(pc,el('h2',null,'Spieler ('+S.players.length+'/30)'));
+  var row=el('div','row');
+  S.players.forEach(function(pl){
+    var c=el('span','chip'+(pl.connected?'':' off'),pl.name+(pl.host?' ♛':''));
+    if(me.host&&!pl.host){
+      var x=el('span','kick','✕');x.title='entfernen';
+      on(x,'click',function(){action('kick',{targetId:pl.id})});
+      add(c,x);
+    }
+    add(row,c);
+  });
+  add(pc,row);
+  var tLobby=tagsBar(true);if(tLobby)add(pc,tLobby);
+  add(app,pc);
+  if(me.host){
+    var sc=el('div','card');
+    add(sc,el('h2',null,'Einstellungen'));
+    add(sc,el('label',null,'Runden (1–5)'));
+    var selR=el('select');
+    [1,2,3,4,5].forEach(function(n){var o=el('option',null,String(n));o.value=n;if(S.settings.rounds===n)o.selected=true;add(selR,o)});
+    on(selR,'change',function(){action('settings',{settings:{rounds:Number(selR.value)}})});
+    add(sc,selR);
+    add(sc,el('label',null,'Zeit pro Meme'));
+    var selT=el('select');
+    [30,45,60,90,120,180,300].forEach(function(n){var o=el('option',null,n+' Sekunden');o.value=n;if(S.settings.time===n)o.selected=true;add(selT,o)});
+    on(selT,'change',function(){action('settings',{settings:{time:Number(selT.value)}})});
+    add(sc,selT);
+    add(sc,el('label',null,'Spielmodus'));
+    var selM=el('select');
+    var o1=el('option',null,'Gleiches Meme für alle');o1.value='same';if(S.settings.mode==='same')o1.selected=true;
+    var o2=el('option',null,'Jeder erhält eine eigene Vorlage');o2.value='mixed';if(S.settings.mode==='mixed')o2.selected=true;
+    add(selM,o1);add(selM,o2);
+    on(selM,'change',function(){action('settings',{settings:{mode:selM.value}})});
+    add(sc,selM);
+    add(sc,el('label',null,'Tags für diesen Raum (mit Komma trennen)'));
+    var inpT=el('input');inpT.maxLength=200;inpT.id='tagInput';inpT.placeholder='z. B. Schule, Tiere, Klassiker';
+    inpT.value=(S.tags||[]).join(', ');
+    var tTimer=null;
+    on(inpT,'input',function(){
+      clearTimeout(tTimer);
+      tTimer=setTimeout(function(){action('settings',{settings:{tags:inpT.value}})},700);
+    });
+    add(sc,inpT);
+    add(sc,el('div','hint','Pro Runde wird ein ausgewählter Tag angezeigt und dient als Grundlage für das Meme.'));
+    var bTest=el('button','btn','Vorlagen-Testmodus');
+    on(bTest,'click',function(){window.open('/test','_blank')});
+    add(sc,bTest);
+    add(app,sc);
+    var bc=el('div','card');
+    if(S.templateCount===0){
+      add(bc,el('div','hint','Keine Vorlagen gefunden. Bitte Bilder (jpg, png, gif, webp, svg) in den Ordner „memes“ legen und neu starten.'));
+    }
+    var bStart=el('button','btn btn-primary big','Spiel starten ('+S.settings.rounds+' Runden)');
+    if(S.players.length<2)bStart.disabled=true;
+    on(bStart,'click',function(){action('start')});
+    add(bc,bStart);
+    if(S.players.length<2)add(bc,el('div','hint','Es sind mindestens 2 Spieler nötig.'));
+    add(app,bc);
+  }else{
+    add(app,el('div','card center waiting','Warte, bis die Lehrkraft das Spiel startet …'));
+  }
+}
+
+function buildCaption(me){
+  add(app,el('h2',null,'Runde '+S.round+' von '+S.rounds));
+  add(app,el('div','sub','Schreibe einen lustigen Text zu deiner Vorlage'));
+  add(app,timerWidget());
+  var c=S.caption;
+  if(!c.mySubmitted){
+    var tb=tagsBar();if(tb)add(app,tb);
+    var box=memeBox(c,null);
+    var pvEls=box.querySelectorAll('.mbox');
+    add(app,box);
+    var f=el('div','card');
+    var inputs=[];
+    var twoClassic=(c.boxes.length===2&&c.boxes[0].y<10&&c.boxes[1].y>60);
+    for(var i=0;i<c.boxes.length;i++){
+      var hint=twoClassic?(i===0?' (oben)':' (unten)'):'';
+      add(f,el('label',null,'Text '+(i+1)+hint));
+      var inp=el('input');inp.maxLength=80;inp.placeholder='Text '+(i+1)+' …';
+      (function(idx,inp2){
+        on(inp2,'input',function(){pvEls[idx].textContent=inp2.value;fitAll(box)});
+      })(i,inp);
+      inputs.push(inp);
+      add(f,inp);
+    }
+    var bs=el('button','btn btn-primary big','Meme einreichen');
+    for(var i=0;i<c.boxes.length;i++){
+      var def=(c.defaults&&c.defaults[i])||'';
+      if(def){inputs[i].value=def;pvEls[i].textContent=def;}
+    }
+    fitAll(box);
+    on(bs,'click',function(){
+      var ts=inputs.map(function(x){return x.value.trim()});
+      if(!ts.some(function(x){return x})){showErr('Bitte mindestens einen Text eingeben.');return}
+      action('submit',{texts:ts});
+    });
+    add(f,bs);
+    add(app,f);
+  }else{
+    add(app,memeBox(c,c.texts));
+    var w=el('div','card center');
+    add(w,el('div',null,'Dein Meme wurde eingereicht!'));
+    var wl=el('div','waiting');wl.id='waitline';
+    add(w,wl);
+    add(app,w);
+  }
+  updateFn=function(){
+    var wl=byId('waitline');
+    if(wl)wl.textContent=S.caption.done+' von '+S.caption.total+' sind fertig.';
+    if(!S.caption.mySubmitted&&byId('pv-top'))return;
+  };
+}
+
+function buildRate(me){
+  var r=S.rate,m=r.meme;
+  if(!m){add(app,el('div','card waiting','Warte auf die nächste Vorlage …'));return}
+  add(app,el('h2',null,'Bewerten ('+r.i+' von '+r.n+')'));
+  add(app,el('div','sub','Runde '+S.round+' – Wie findest du dieses Meme?'));
+  add(app,timerWidget());
+  var tb2=tagsBar();if(tb2)add(app,tb2);
+  add(app,memeBox(m,m.texts));
+  if(m.mine){
+    add(app,el('div','chip center','Dein eigenes Meme – du bewertest es nicht selbst.'));
+  }else{
+    var v=el('div','votes');
+    var kinds=[['up','👍','TOP'],['meh','😐','MEH'],['down','👎','FLOP']];
+    kinds.forEach(function(k){
+      var b=el('button','vbtn');b.id='v-'+k[0];b.type='button';
+      add(b,el('span',null,k[1]));add(b,el('span','vsub',k[2]));
+      on(b,'click',function(){action('vote',{kind:k[0],memeId:m.id})});
+      add(v,b);
+    });
+    add(app,v);
+    var br=el('div','buddyrow');
+    var bb=el('button','btn btn-gold','🤝 Meme-Buddy');bb.id='buddybtn';bb.type='button';
+    on(bb,'click',function(){action('buddy',{memeId:m.id})});
+    add(br,bb);
+    add(app,br);
+    add(app,el('div','hint','Meme-Buddy (einmal pro Runde): Du bekommst die Hälfte der Punkte, die dieses Meme erzielt.'));
+    updateFn=function(){
+      kinds.forEach(function(k){var b=byId('v-'+k[0]);if(b&&m.myVote===k[0])b.classList.add('sel');else if(b)b.classList.remove('sel')});
+      var bb2=byId('buddybtn');
+      if(bb2){if(m.buddyUsed&&!m.buddyHere){bb2.disabled=true;bb2.textContent='🤝 Buddy vergeben'}else{bb2.disabled=false;bb2.textContent=m.buddyHere?'🤝 Buddy gesetzt (ändern)':'🤝 Meme-Buddy'}}
+    };
+  }
+}
+
+function buildResult(me){
+  var r=S.result,m=r.meme;
+  add(app,el('h2',null,'Ergebnis'));
+  var tb3=tagsBar();if(tb3)add(app,tb3);
+  add(app,memeBox(m,m.texts));
+  var c=el('div','card center');
+  add(c,el('div','chip','Von: '+m.author));
+  var row=el('div','row');
+  row.style.justifyContent='center';
+  add(row,el('span','chip','👍 '+m.ups));
+  add(row,el('span','chip','😐 '+m.mehs));
+  add(row,el('span','chip','👎 '+m.downs));
+  add(row,el('span','chip','🤝 '+m.buddies));
+  add(c,row);
+  var pts=el('h2',null,(m.score>0?'+':'')+m.score+' Punkte');
+  if(m.score>0)pts.className='p1';
+  add(c,pts);
+  if(m.buddyGain!==null&&m.buddyGain!==undefined){
+    add(c,el('div','pill','Dein Meme-Buddy: '+(m.buddyGain>0?'+':'')+m.buddyGain+' Punkte'));
+  }
+  add(app,c);
+}
+
+function buildRound(me){
+  add(app,el('h2',null,'Runde '+S.round+' – Ergebnisse'));
+  var tag=tagsBar();if(tag)add(app,tag);
+  add(app,timerWidget());
+  var rc=el('div','card');
+  add(rc,el('h2',null,'Memes dieser Runde'));
+  (S.roundResults||[]).forEach(function(r,i){
+    var row=el('div','lrow');
+    var left=el('span',null,(i+1)+'. '+r.name);
+    var right=el('span','pts',(r.score>0?'+':'')+r.score);
+    if(i===0)right.className='pts p1';
+    add(row,left);add(row,right);add(rc,row);
+  });
+  add(app,rc);
+  var lc=el('div','card');
+  add(lc,el('h2',null,'Gesamtwertung'));
+  var sorted=S.players.slice().sort(function(a,b){return b.score-a.score});
+  sorted.forEach(function(p,i){
+    var row=el('div','lrow');
+    var left=el('span',null,(i+1)+'. '+p.name+(p.host?' ♛':''));
+    var right=el('span','pts',p.score+' Punkte');
+    if(i===0){left.className='p1';right.className='pts p1'}
+    else if(i===1){left.className='p2';right.className='pts p2'}
+    else if(i===2){left.className='p3';right.className='pts p3'}
+    add(row,left);add(row,right);add(lc,row);
+  });
+  add(app,lc);
+  if(!me.host)add(app,el('div','waiting','Nächste Runde startet automatisch …'));
+}
+
+function buildFinal(me){
+  add(app,el('h2',null,'Endstand'));
+  add(app,el('div','sub','Danke fürs Spielen!'));
+  var sorted=S.players.slice().sort(function(a,b){return b.score-a.score});
+  if(sorted.length){
+    var pod=el('div','podium');
+    var order=[sorted[1],sorted[0],sorted[2]];
+    order.forEach(function(p){
+      if(!p)return;
+      var d=el('div','pod');
+      var medal=sorted.indexOf(p)===0?'🥇':(sorted.indexOf(p)===1?'🥈':'🥉');
+      add(d,el('div','medal',medal));
+      add(d,el('div',null,p.name));
+      add(d,el('div','pts',p.score+' Punkte'));
+      add(pod,d);
+    });
+    add(app,pod);
+  }
+  if(sorted.length>3){
+    var lc=el('div','card');
+    sorted.slice(3).forEach(function(p,i){
+      var row=el('div','lrow');
+      add(row,el('span',null,(i+4)+'. '+p.name));
+      add(row,el('span','pts',p.score));
+      add(lc,row);
+    });
+    add(app,lc);
+  }
+  if(me.host){
+    var b=el('div','card');
+    var br=el('button','btn btn-primary big','Neues Spiel (gleiche Runde)');
+    on(br,'click',function(){action('restart')});
+    add(b,br);
+    add(b,el('div','hint','Alle Spieler bleiben im Raum und geben neue Nicknames/spielen erneut.'));
+    add(app,b);
+  }else{
+    add(app,el('div','waiting','Die Lehrkraft kann ein neues Spiel starten.'));
+  }
+}
+
+function tick(){
+  if(!S||!S.deadline)return;
+  var rem=Math.max(0,S.deadline-Date.now());
+  var tb=byId('tbar');
+  if(tb)tb.style.width=(100*rem/(S.duration||1))+'%';
+  var ts=byId('tsec');
+  if(ts)ts.textContent=Math.ceil(rem/1000)+' s';
+}
+
+on(window,'resize',function(){
+  var boxes=document.querySelectorAll('.memebox');
+  for(var i=0;i<boxes.length;i++)fitAll(boxes[i]);
+});
+
+boot();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meme-Party – Vorlagen-Testmodus</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#14151d;color:#e8eaf2;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding:24px}
+  h1{font-size:26px;margin-bottom:6px}
+  h1 span{color:#ff5b2e}
+  .hint{color:#9aa0b4;font-size:14px;line-height:1.5;max-width:860px}
+  .bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:18px 0 6px}
+  .count{font-size:15px;color:#e8eaf2}
+  .count b{color:#ff5b2e}
+  .btn{background:#262a3d;border:1px solid #3a3f58;color:#e8eaf2;padding:9px 16px;border-radius:10px;cursor:pointer;font-size:14px}
+  .btn:hover{background:#2e3348}
+  .btn:disabled{opacity:.5;cursor:default}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-top:18px}
+  .card{background:#1e2030;border:1px solid #2c3046;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}
+  .card.off{opacity:.55}
+  .imgwrap{position:relative;border-radius:10px;overflow:hidden;background:#101119;line-height:0}
+  .imgwrap img{width:100%;height:auto;display:block}
+  .tbox{position:absolute;border:2px dashed rgba(255,170,60,.85);border-radius:6px;
+        display:flex;align-items:flex-start;justify-content:center;
+        font-size:11px;color:rgba(255,170,60,.95);font-weight:600;
+        padding:2px 4px;line-height:1.2;letter-spacing:.4px;text-transform:uppercase}
+  .meta{font-size:13px;color:#9aa0b4;line-height:1.45}
+  .meta .nm{color:#e8eaf2;font-size:14px;font-weight:600}
+  .row{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;user-select:none}
+  .row input{width:18px;height:18px;accent-color:#ff5b2e;cursor:pointer}
+  .nb{color:#9aa0b4;font-size:12px}
+  .msg{margin-top:14px;color:#9aa0b4;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Meme-Party – <span>Vorlagen-Testmodus</span></h1>
+<div class="hint">Hier lassen sich alle Vorlagen mit ihren Textfeldern in Ruhe betrachten, ohne eine Partie zu spielen. Entfernen Sie den Haken bei einer Vorlage, damit sie in keiner Partie mehr auftaucht. Die Auswahl bleibt auch nach einem Neustart des Servers erhalten. Gestrichelte Rahmen zeigen, wo die Textfelder liegen.</div>
+<div class="bar">
+  <div class="count" id="count"></div>
+  <button class="btn" id="allOn">Alle aktivieren</button>
+</div>
+<div class="grid" id="grid"></div>
+<div class="msg" id="msg"></div>
+<script>
+var grid=document.getElementById('grid'),countEl=document.getElementById('count'),msgEl=document.getElementById('msg');
+
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined&&txt!==null)e.textContent=txt;return e}
+function boxOverlay(b,i){
+  var d=el('div','tbox','Text '+(i+1));
+  d.style.left=b.x+'%';d.style.top=b.y+'%';d.style.width=b.w+'%';d.style.height=b.h+'%';
+  if(b.rotation)d.style.transform='rotate('+b.rotation+'deg)';
+  return d;
+}
+function render(ts){
+  var on=0;for(var i=0;i<ts.length;i++)if(ts[i].enabled)on++;
+  countEl.textContent='';
+  countEl.appendChild(el('b',null,String(on)));
+  countEl.appendChild(document.createTextNode(' von '+ts.length+' Vorlagen aktiviert'));
+  grid.innerHTML='';
+  ts.forEach(function(t){
+    var card=el('div','card'+(t.enabled?'':' off'));
+    var wrap=el('div','imgwrap');
+    var img=el('img');img.loading='lazy';img.src='/memes/'+t.file;img.alt=t.name||t.file;
+    wrap.appendChild(img);
+    (t.boxes||[]).forEach(function(b,i){wrap.appendChild(boxOverlay(b,i))});
+    card.appendChild(wrap);
+    var meta=el('div','meta');
+    meta.appendChild(el('div','nm',t.name||t.file.replace(/\.[^.]+$/,'')));
+    meta.appendChild(el('div',null,t.file));
+    var nb=(t.boxes&&t.boxes.length)?t.boxes.length+' Textfelder':'keine Textfelder (ganze Fläche)';
+    meta.appendChild(el('div','nb',nb));
+    card.appendChild(meta);
+    var row=el('label','row');
+    var cb=el('input');cb.type='checkbox';cb.checked=!!t.enabled;
+    cb.addEventListener('change',function(){
+      cb.disabled=true;
+      fetch('/api/templates/toggle',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({file:t.file,enabled:cb.checked})})
+      .then(function(r){return r.json()})
+      .then(function(j){cb.disabled=false;if(!j.ok){cb.checked=!cb.checked;msgEl.textContent='Änderung fehlgeschlagen.';return}load()})
+      .catch(function(){cb.disabled=false;cb.checked=!cb.checked;msgEl.textContent='Server nicht erreichbar.'});
+    });
+    row.appendChild(cb);row.appendChild(document.createTextNode(' im Spiel verwenden'));
+    card.appendChild(row);
+    grid.appendChild(card);
+  });
+}
+function load(){
+  fetch('/api/templates').then(function(r){return r.json()}).then(function(j){render(j.templates||[])})
+  .catch(function(){msgEl.textContent='Vorlagen konnten nicht geladen werden.'});
+}
+document.getElementById('allOn').addEventListener('click',function(){
+  var btn=this;btn.disabled=true;
+  fetch('/api/templates').then(function(r){return r.json()}).then(function(j){
+    var ts=j.templates||[],off=ts.filter(function(t){return !t.enabled});
+    var chain=Promise.resolve();
+    off.forEach(function(t){
+      chain=chain.then(function(){return fetch('/api/templates/toggle',{method:'POST',
+        headers:{'Content-Type':'application/json'},body:JSON.stringify({file:t.file,enabled:true})})
+        .then(function(r){return r.json()})});
+    });
+    return chain;
+  }).then(function(){btn.disabled=false;load()}).catch(function(){btn.disabled=false;load()});
+});
+load();
+</script>
+</body>
+</html>
