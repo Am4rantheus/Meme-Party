@@ -1,0 +1,48 @@
+{
+ "name": "Is This A Pigeon",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 2.84,
+   "y": 2.67,
+   "w": 50.79,
+   "h": 23.58,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 58.16,
+   "y": 33.12,
+   "w": 38.94,
+   "h": 19.72,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.01,
+   "y": 81.33,
+   "w": 97.92,
+   "h": 16.07,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

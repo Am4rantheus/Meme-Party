@@ -1,0 +1,34 @@
+{
+ "name": "No - Yes",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 38.98,
+   "y": 4.34,
+   "w": 57.96,
+   "h": 44.4,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 39.39,
+   "y": 52.79,
+   "w": 57.35,
+   "h": 43.89,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

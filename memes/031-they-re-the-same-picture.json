@@ -1,0 +1,48 @@
+{
+ "name": "They're The Same Picture",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 11.04,
+   "y": 7.04,
+   "w": 33.13,
+   "h": 25,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 11
+  },
+  {
+   "x": 58.48,
+   "y": 12.7,
+   "w": 39.59,
+   "h": 25.54,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 9
+  },
+  {
+   "x": 35.51,
+   "y": 81.31,
+   "w": 60.41,
+   "h": 11.68,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

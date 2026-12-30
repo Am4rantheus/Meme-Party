@@ -1,0 +1,62 @@
+{
+ "name": "Inhaling Seagull",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 0.95,
+   "y": 0.42,
+   "w": 97.95,
+   "h": 8.21,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.18,
+   "y": 24.28,
+   "w": 97.95,
+   "h": 7.29,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 58.94,
+   "y": 55.89,
+   "w": 38.3,
+   "h": 5.81,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.18,
+   "y": 90.09,
+   "w": 97.71,
+   "h": 9.03,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

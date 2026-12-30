@@ -1,0 +1,48 @@
+{
+ "name": "Bell Curve",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 2.65,
+   "y": 46.93,
+   "w": 28.57,
+   "h": 13.96,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 37.76,
+   "y": 0,
+   "w": 23.67,
+   "h": 12.85,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 74.29,
+   "y": 38.33,
+   "w": 21.02,
+   "h": 13.13,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

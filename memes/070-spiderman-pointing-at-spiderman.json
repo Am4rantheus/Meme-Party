@@ -1,0 +1,34 @@
+{
+ "name": "spiderman pointing at spiderman",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 4.9,
+   "y": 40.63,
+   "w": 43.67,
+   "h": 34.07,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 54.08,
+   "y": 43.8,
+   "w": 43.47,
+   "h": 42.78,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

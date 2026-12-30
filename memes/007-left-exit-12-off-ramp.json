@@ -1,0 +1,48 @@
+{
+ "name": "Left Exit 12 Off Ramp",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 22.65,
+   "y": 10.7,
+   "w": 16.53,
+   "h": 24.39,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#024646",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 52.86,
+   "y": 11.12,
+   "w": 19.39,
+   "h": 23.53,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#024646",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 26.12,
+   "y": 72.31,
+   "w": 55.71,
+   "h": 15.19,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 90
+  }
+ ]
+}

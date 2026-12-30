@@ -1,0 +1,34 @@
+{
+ "name": "Always Has Been",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 25.51,
+   "y": 34.47,
+   "w": 35.71,
+   "h": 8.71,
+   "size": 100,
+   "caps": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 70.82,
+   "y": 1.09,
+   "w": 28.16,
+   "h": 10.16,
+   "size": 100,
+   "caps": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

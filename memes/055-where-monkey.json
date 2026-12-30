@@ -1,0 +1,34 @@
+{
+ "name": "where monkey",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 45.1,
+   "y": 13.72,
+   "w": 23.47,
+   "h": 17.42,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 65.1,
+   "y": 51.53,
+   "w": 22.86,
+   "h": 14.89,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

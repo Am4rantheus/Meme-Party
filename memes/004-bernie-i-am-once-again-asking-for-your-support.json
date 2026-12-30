@@ -1,0 +1,34 @@
+{
+ "name": "Bernie I Am Once Again Asking For Your Support",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.02,
+   "y": 6.73,
+   "w": 38.98,
+   "h": 28.27,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 1.02,
+   "y": 86.22,
+   "w": 97.96,
+   "h": 11.12,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

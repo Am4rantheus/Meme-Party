@@ -47,14 +47,24 @@ The uploaded bundle had 205 images and 205 matching JSON sidecars. Of those,
 numerically inside their image bounds. The remaining 122 rely on the
 standard top/bottom boxes. This automated bounds check cannot confirm that a
 box aligns with the intended region in the actual image, so review those
-overlays in `/test` before publishing a template set.
+overlays in `/test`; the images and sidecars are included in `memes/` after
+the repository owner confirmed public redistribution rights.
+
+Visual review corrected the most obvious generated-layout mismatches:
+`Galaxy Brain` now uses the blank left side of each panel, `Distracted
+Girlfriend` and `No Take, Only Throw` map fields to their side-by-side
+subjects, `Drowning High Five` uses its four quadrants, `Daily Struggle` uses
+its two panels, and `I Made This` places fields in its speech bubbles.
+Templates with a single scene and no matching panel layout now use the
+standard top/bottom caption areas instead of arbitrary equal-height strips.
 
 The sidecars contained `name`, `quelle`, and optional `boxes`; none contained
 template tags. The game's existing “Themenschwerpunkte” are per-room prompt
 labels shown during play, not tags used to classify or filter templates.
 Consequently, the current game has no template-tag system or reliable way to
-identify which source templates are “current” versus “classic”. Do not treat
-room topics as template categories.
+identify which source templates are “current” versus “classic”. The sidecars
+also contain no creation dates, so that distinction cannot be inferred
+reliably from this catalog. Do not treat room topics as template categories.
 
 ## Publishing
 

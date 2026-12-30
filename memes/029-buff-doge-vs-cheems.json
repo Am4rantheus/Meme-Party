@@ -1,0 +1,62 @@
+{
+ "name": "Buff Doge vs. Cheems",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.02,
+   "y": 1.33,
+   "w": 45.51,
+   "h": 10.13,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "top",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 57.14,
+   "y": 1.43,
+   "w": 42.04,
+   "h": 14.38,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "top",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 0,
+   "y": 74.15,
+   "w": 46.53,
+   "h": 17.83,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 58.16,
+   "y": 74.15,
+   "w": 40.82,
+   "h": 17.83,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

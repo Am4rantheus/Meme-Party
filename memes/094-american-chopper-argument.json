@@ -1,0 +1,76 @@
+{
+ "name": "American Chopper Argument",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.09,
+   "y": 12.83,
+   "w": 97.81,
+   "h": 6.89,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 34.69,
+   "y": 32.83,
+   "w": 64.06,
+   "h": 6.89,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 24.38,
+   "y": 53.17,
+   "w": 74.22,
+   "h": 6.61,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.78,
+   "y": 72.11,
+   "w": 44.22,
+   "h": 7.72,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.94,
+   "y": 93.83,
+   "w": 98.13,
+   "h": 5.22,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

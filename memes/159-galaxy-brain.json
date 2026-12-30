@@ -1,0 +1,42 @@
+{
+ "name": "Galaxy Brain",
+ "quelle": "memegen.link",
+ "boxes": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 47.5,
+   "h": 25,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  },
+  {
+   "x": 0,
+   "y": 25,
+   "w": 47.5,
+   "h": 25,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  },
+  {
+   "x": 0,
+   "y": 50,
+   "w": 47.5,
+   "h": 25,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  },
+  {
+   "x": 0,
+   "y": 75,
+   "w": 47.5,
+   "h": 25,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  }
+ ]
+}

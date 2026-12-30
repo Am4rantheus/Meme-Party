@@ -1,0 +1,48 @@
+{
+ "name": "Sad Pablo Escobar",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 0.82,
+   "y": 34.61,
+   "w": 97.96,
+   "h": 14.22,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.02,
+   "y": 79.97,
+   "w": 47.76,
+   "h": 17.33,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 51.22,
+   "y": 79.99,
+   "w": 47.55,
+   "h": 17.33,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

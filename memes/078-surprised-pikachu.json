@@ -1,0 +1,48 @@
+{
+ "name": "Surprised Pikachu",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.43,
+   "y": 0.79,
+   "w": 97.73,
+   "h": 8.77,
+   "size": 100,
+   "caps": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 1.43,
+   "y": 14.69,
+   "w": 97.73,
+   "h": 8.56,
+   "size": 100,
+   "caps": false,
+   "align": "left",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 1.43,
+   "y": 28.16,
+   "w": 97.73,
+   "h": 8.77,
+   "size": 100,
+   "caps": false,
+   "align": "left",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

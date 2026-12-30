@@ -1,0 +1,62 @@
+{
+ "name": "Expanding Brain",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 0.82,
+   "y": 0.58,
+   "w": 47.55,
+   "h": 23.57,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.82,
+   "y": 25.61,
+   "w": 47.55,
+   "h": 24.3,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.82,
+   "y": 51.22,
+   "w": 47.55,
+   "h": 21.68,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.82,
+   "y": 74.82,
+   "w": 47.55,
+   "h": 22.96,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

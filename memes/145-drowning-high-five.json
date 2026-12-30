@@ -1,0 +1,10 @@
+{
+ "name": "Drowning High Five",
+ "quelle": "memegen.link",
+ "boxes": [
+  { "x": 2, "y": 2, "w": 46, "h": 46, "size": 100, "align": "center", "valign": "middle" },
+  { "x": 52, "y": 2, "w": 46, "h": 46, "size": 100, "align": "center", "valign": "middle" },
+  { "x": 2, "y": 52, "w": 46, "h": 46, "size": 100, "align": "center", "valign": "middle" },
+  { "x": 52, "y": 52, "w": 46, "h": 46, "size": 100, "align": "center", "valign": "middle" }
+ ]
+}

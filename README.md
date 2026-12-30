@@ -3,7 +3,7 @@
 Community-created local batch-server game inspired by Make it Meme. One
 computer hosts the game; other players join through a browser on the same
 network. The server has no npm dependencies and creates original example
-templates on its first start.
+templates on first start if no templates are installed.
 
 ## Start
 
@@ -28,7 +28,7 @@ devices.
 .
 ├── server.js                  # HTTP server, game logic, and browser client
 ├── START-MEME-PARTY.bat       # Windows launcher (uses Node.js from PATH)
-├── memes/                     # Local templates; created examples are not committed
+├── memes/                     # 205 image templates and their JSON metadata
 ├── docs/
 │   └── meme-templates.md      # Template format and audit notes
 ├── tools/
@@ -37,11 +37,10 @@ devices.
     └── validate-meme-templates.test.js
 ```
 
-The template images and metadata from the supplied archive are not included
-in this public repository because their redistribution licenses could not be
-verified. The game instead creates its built-in, original SVG examples in
-`memes/`. Only add templates that you have permission to publish, and include
-their source and license information.
+The supplied archive's 205 image templates and metadata are included with the
+owner's confirmation that they may be redistributed publicly. If you add
+more templates, only publish images you have permission to redistribute and
+include their source and license information.
 
 ## Game and templates
 

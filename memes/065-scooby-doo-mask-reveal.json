@@ -1,0 +1,62 @@
+{
+ "name": "Scooby doo mask reveal",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.22,
+   "y": 28.47,
+   "w": 37.76,
+   "h": 19.03,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 61.43,
+   "y": 35.36,
+   "w": 36.73,
+   "h": 14.59,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.43,
+   "y": 75.61,
+   "w": 36.53,
+   "h": 16.28,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 61.84,
+   "y": 74.34,
+   "w": 35.92,
+   "h": 21.33,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

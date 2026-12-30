@@ -1,0 +1,48 @@
+{
+ "name": "Two Paths",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 0,
+   "y": 19.8,
+   "w": 47.55,
+   "h": 23.37,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 48.57,
+   "y": 19.69,
+   "w": 50,
+   "h": 24.18,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 36.94,
+   "y": 82.4,
+   "w": 25.31,
+   "h": 17.6,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

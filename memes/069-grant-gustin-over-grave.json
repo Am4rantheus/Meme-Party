@@ -1,0 +1,34 @@
+{
+ "name": "Grant Gustin over grave",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 13.06,
+   "y": 31.58,
+   "w": 24.29,
+   "h": 26.93,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": -2
+  },
+  {
+   "x": 8.98,
+   "y": 78.44,
+   "w": 41.22,
+   "h": 18.77,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

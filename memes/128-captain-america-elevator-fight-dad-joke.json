@@ -1,0 +1,33 @@
+{
+ "name": "Captain America Elevator Fight Dad Joke",
+ "quelle": "memegen.link",
+ "boxes": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 100,
+   "h": 33.33,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  },
+  {
+   "x": 0,
+   "y": 33.33,
+   "w": 100,
+   "h": 33.33,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  },
+  {
+   "x": 0,
+   "y": 66.67,
+   "w": 100,
+   "h": 33.33,
+   "size": 100,
+   "align": "center",
+   "valign": "top"
+  }
+ ]
+}

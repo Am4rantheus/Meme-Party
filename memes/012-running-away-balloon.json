@@ -1,0 +1,76 @@
+{
+ "name": "Running Away Balloon",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 2.65,
+   "y": 31.24,
+   "w": 43.27,
+   "h": 12.11,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 63.47,
+   "y": 8.27,
+   "w": 35.51,
+   "h": 23.94,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0.82,
+   "y": 73.14,
+   "w": 25.1,
+   "h": 16.05,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 33.06,
+   "y": 76.33,
+   "w": 32.04,
+   "h": 9.68,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 79.59,
+   "y": 57.97,
+   "w": 19.59,
+   "h": 18.02,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

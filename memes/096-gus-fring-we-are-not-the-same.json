@@ -1,0 +1,48 @@
+{
+ "name": "Gus Fring we are not the same",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.02,
+   "y": 0.71,
+   "w": 97.96,
+   "h": 25,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.84,
+   "y": 45.71,
+   "w": 97.96,
+   "h": 25,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.63,
+   "y": 74.86,
+   "w": 97.96,
+   "h": 25,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

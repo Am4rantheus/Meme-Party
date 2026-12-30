@@ -1,0 +1,34 @@
+{
+ "name": "They don't know",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 30.41,
+   "y": 1.02,
+   "w": 68.57,
+   "h": 19.71,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 1.43,
+   "y": 85.49,
+   "w": 97.96,
+   "h": 14.42,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Gru's Plan",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 28.78,
+   "y": 10.18,
+   "w": 18.78,
+   "h": 38.68,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 79.18,
+   "y": 11.68,
+   "w": 18.57,
+   "h": 37.41,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 29.59,
+   "y": 61.36,
+   "w": 17.96,
+   "h": 37.73,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 79.59,
+   "y": 61.36,
+   "w": 18.16,
+   "h": 37.73,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

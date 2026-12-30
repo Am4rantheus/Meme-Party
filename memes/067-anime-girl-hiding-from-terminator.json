@@ -1,0 +1,34 @@
+{
+ "name": "Anime Girl Hiding from Terminator",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 43.06,
+   "h": 25,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 43.47,
+   "y": 56.08,
+   "w": 46.53,
+   "h": 28.56,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

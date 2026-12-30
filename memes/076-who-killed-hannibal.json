@@ -1,0 +1,48 @@
+{
+ "name": "Who Killed Hannibal",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 48.91,
+   "y": 29.38,
+   "w": 41.8,
+   "h": 16.11,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 4.69,
+   "y": 37.22,
+   "w": 38.91,
+   "h": 12.29,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 35.08,
+   "y": 82.85,
+   "w": 64.06,
+   "h": 15,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

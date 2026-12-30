@@ -1,0 +1,48 @@
+{
+ "name": "Two Buttons",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 9.18,
+   "y": 9.31,
+   "w": 31.22,
+   "h": 9.98,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 90
+  },
+  {
+   "x": 45.51,
+   "y": 6.07,
+   "w": 23.88,
+   "h": 8.9,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 90
+  },
+  {
+   "x": 3.27,
+   "y": 82.95,
+   "w": 93.27,
+   "h": 13.4,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

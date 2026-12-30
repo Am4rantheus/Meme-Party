@@ -1,0 +1,34 @@
+{
+ "name": "Friendship ended",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 65.71,
+   "y": 1.63,
+   "w": 33.27,
+   "h": 24.46,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 33.06,
+   "y": 23.3,
+   "w": 27.76,
+   "h": 18.2,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Daily Struggle",
+ "quelle": "memegen.link",
+ "boxes": [
+  { "x": 2, "y": 2, "w": 96, "h": 45, "size": 100, "align": "center", "valign": "middle" },
+  { "x": 2, "y": 52, "w": 96, "h": 46, "size": 100, "align": "center", "valign": "middle" }
+ ]
+}

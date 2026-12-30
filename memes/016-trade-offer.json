@@ -1,0 +1,48 @@
+{
+ "name": "Trade Offer",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 5.44,
+   "y": 22.31,
+   "w": 34.3,
+   "h": 8.93,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 54.79,
+   "y": 22.51,
+   "w": 36.4,
+   "h": 8.93,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 0.76,
+   "y": 88.67,
+   "w": 97.72,
+   "h": 10.09,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

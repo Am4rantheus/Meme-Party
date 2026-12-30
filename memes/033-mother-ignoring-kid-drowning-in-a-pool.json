@@ -1,0 +1,62 @@
+{
+ "name": "Mother Ignoring Kid Drowning In A Pool",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 12.86,
+   "y": 46.55,
+   "w": 25.71,
+   "h": 10.15,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 37.14,
+   "y": 27.22,
+   "w": 25.71,
+   "h": 11.39,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 74.49,
+   "y": 34.25,
+   "w": 23.27,
+   "h": 9.84,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 36.53,
+   "y": 76.78,
+   "w": 34.08,
+   "h": 17.27,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

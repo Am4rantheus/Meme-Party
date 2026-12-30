@@ -1,0 +1,48 @@
+{
+ "name": "Grim Reaper Knocking Door",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 4.69,
+   "y": 10.79,
+   "w": 17.35,
+   "h": 28.6,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 27.96,
+   "y": 8.28,
+   "w": 27.35,
+   "h": 33.18,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 90
+  },
+  {
+   "x": 65.51,
+   "y": 5.78,
+   "w": 27.76,
+   "h": 43.32,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "name": "Bike Fall",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 52.45,
+   "y": 14.26,
+   "w": 40.41,
+   "h": 19.6,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 7.76,
+   "y": 49.94,
+   "w": 36.12,
+   "h": 16.75,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  },
+  {
+   "x": 48.98,
+   "y": 69.61,
+   "w": 43.27,
+   "h": 11.34,
+   "size": 100,
+   "caps": false,
+   "align": "center",
+   "valign": "middle",
+   "color": "#000000",
+   "stroke": "#ffffff",
+   "font": "arial",
+   "rotation": 0
+  }
+ ]
+}

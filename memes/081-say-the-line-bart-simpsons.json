@@ -1,0 +1,48 @@
+{
+ "name": "say the line bart! simpsons",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 1.22,
+   "y": 25.18,
+   "w": 97.96,
+   "h": 8.38,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 2.04,
+   "y": 35.93,
+   "w": 97.96,
+   "h": 12.35,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 0,
+   "y": 88.85,
+   "w": 97.96,
+   "h": 11.11,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}

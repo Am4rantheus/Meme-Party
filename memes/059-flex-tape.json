@@ -1,0 +1,48 @@
+{
+ "name": "Flex Tape",
+ "quelle": "imgflip.com",
+ "boxes": [
+  {
+   "x": 58.98,
+   "y": 0.73,
+   "w": 40,
+   "h": 19,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 39.18,
+   "y": 63.54,
+   "w": 41.63,
+   "h": 14.08,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  },
+  {
+   "x": 19.39,
+   "y": 19.12,
+   "w": 22.04,
+   "h": 11.35,
+   "size": 100,
+   "caps": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#ffffff",
+   "stroke": "#000000",
+   "font": "impact",
+   "rotation": 0
+  }
+ ]
+}
